@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Placeholder reparaciones de celulares - placa de circuito">
+  <defs>
+    <radialGradient id="rg1" cx="35%" cy="30%" r="90%">
+      <stop offset="0%" stop-color="#0f1a14"/>
+      <stop offset="60%" stop-color="#080d0a"/>
+      <stop offset="100%" stop-color="#050706"/>
+    </radialGradient>
+    <linearGradient id="chip1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10241a"/>
+      <stop offset="100%" stop-color="#0a130e"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#rg1)"/>
+  <!-- grid -->
+  <g stroke="#39FF88" stroke-width="1" opacity="0.06">
+    <path d="M0 60h800M0 120h800M0 180h800M0 240h800M0 300h800M0 360h800M0 420h800M0 480h800M0 540h800"/>
+    <path d="M60 0v600M120 0v600M180 0v600M240 0v600M300 0v600M360 0v600M420 0v600M480 0v600M540 0v600M600 0v600M660 0v600M720 0v600"/>
+  </g>
+  <!-- traces -->
+  <g stroke="#39FF88" stroke-width="2" fill="none" opacity="0.45" stroke-linecap="round">
+    <path d="M120 160h140v90h120"/>
+    <path d="M380 250v140h180"/>
+    <path d="M120 420h180v-70h120"/>
+    <path d="M560 160v120h120"/>
+    <path d="M200 480h260"/>
+  </g>
+  <!-- nodes -->
+  <g fill="#39FF88" filter="url(#glow)">
+    <circle cx="120" cy="160" r="5"/><circle cx="380" cy="250" r="5"/>
+    <circle cx="560" cy="280" r="5"/><circle cx="300" cy="350" r="5"/>
+    <circle cx="460" cy="480" r="5"/><circle cx="680" cy="280" r="5"/>
+  </g>
+  <!-- main chip -->
+  <rect x="300" y="220" width="200" height="170" rx="10" fill="url(#chip1)" stroke="#39FF88" stroke-opacity="0.5" stroke-width="2"/>
+  <rect x="330" y="250" width="140" height="110" rx="6" fill="none" stroke="#39FF88" stroke-opacity="0.25"/>
+  <g stroke="#39FF88" stroke-opacity="0.5" stroke-width="3">
+    <path d="M300 250h-18M300 280h-18M300 310h-18M300 340h-18"/>
+    <path d="M500 250h18M500 280h18M500 310h18M500 340h18"/>
+    <path d="M340 220v-18M380 220v-18M420 220v-18M460 220v-18"/>
+    <path d="M340 390v18M380 390v18M420 390v18M460 390v18"/>
+  </g>
+  <!-- small chips -->
+  <rect x="130" y="120" width="70" height="50" rx="5" fill="url(#chip1)" stroke="#39FF88" stroke-opacity="0.35"/>
+  <rect x="600" y="380" width="80" height="60" rx="5" fill="url(#chip1)" stroke="#39FF88" stroke-opacity="0.35"/>
+  <rect x="560" y="120" width="60" height="60" rx="5" fill="url(#chip1)" stroke="#39FF88" stroke-opacity="0.35"/>
+  <!-- corner brackets -->
+  <g stroke="#39FF88" stroke-opacity="0.5" stroke-width="2" fill="none">
+    <path d="M30 30h34M30 30v34"/><path d="M770 30h-34M770 30v34"/>
+    <path d="M30 570h34M30 570v-34"/><path d="M770 570h-34M770 570v-34"/>
+  </g>
+  <text x="40" y="565" font-family="monospace" font-size="13" fill="#39FF88" opacity="0.55" letter-spacing="3">// PCB-REPAIR · PLACEHOLDER</text>
+</svg>

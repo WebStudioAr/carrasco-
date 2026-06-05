@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Placeholder cambio de modulo y pantalla">
+  <defs>
+    <radialGradient id="rg2" cx="55%" cy="40%" r="80%">
+      <stop offset="0%" stop-color="#0e1813"/>
+      <stop offset="60%" stop-color="#080d0a"/>
+      <stop offset="100%" stop-color="#050706"/>
+    </radialGradient>
+    <linearGradient id="screenG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c1712" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#16302259"/>
+      <stop offset="55%" stop-color="#39FF8822"/>
+      <stop offset="100%" stop-color="#070b09"/>
+    </linearGradient>
+    <filter id="glow2"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#rg2)"/>
+  <g stroke="#39FF88" stroke-width="1" opacity="0.05">
+    <path d="M0 100h800M0 200h800M0 300h800M0 400h800M0 500h800"/>
+    <path d="M100 0v600M200 0v600M300 0v600M400 0v600M500 0v600M600 0v600M700 0v600"/>
+  </g>
+  <!-- phone body (back) -->
+  <g transform="rotate(-8 400 320)">
+    <rect x="300" y="150" width="200" height="330" rx="34" fill="#0a110d" stroke="#39FF88" stroke-opacity="0.3" stroke-width="2"/>
+    <rect x="318" y="172" width="164" height="286" rx="20" fill="#0c1611" stroke="#39FF88" stroke-opacity="0.15"/>
+    <rect x="350" y="200" width="60" height="50" rx="8" fill="none" stroke="#39FF88" stroke-opacity="0.25"/>
+    <circle cx="370" cy="225" r="10" fill="none" stroke="#39FF88" stroke-opacity="0.4"/>
+  </g>
+  <!-- floating screen module (exploded) -->
+  <g transform="rotate(-8 470 290)" filter="url(#glow2)">
+    <rect x="380" y="90" width="200" height="330" rx="30" fill="url(#screenG)" stroke="#39FF88" stroke-opacity="0.6" stroke-width="2"/>
+    <rect x="398" y="112" width="164" height="286" rx="16" fill="none" stroke="#39FF88" stroke-opacity="0.2"/>
+    <!-- reflection lines -->
+    <path d="M410 120l120 260" stroke="#39FF88" stroke-opacity="0.18" stroke-width="14"/>
+    <path d="M440 110l110 250" stroke="#ffffff" stroke-opacity="0.06" stroke-width="6"/>
+    <!-- flex cable -->
+    <path d="M460 420c-10 30 10 50 30 60" stroke="#39FF88" stroke-opacity="0.5" stroke-width="6" fill="none"/>
+    <rect x="478" y="476" width="40" height="22" rx="3" fill="#0a130e" stroke="#39FF88" stroke-opacity="0.5"/>
+  </g>
+  <g stroke="#39FF88" stroke-opacity="0.5" stroke-width="2" fill="none">
+    <path d="M30 30h34M30 30v34"/><path d="M770 30h-34M770 30v34"/>
+    <path d="M30 570h34M30 570v-34"/><path d="M770 570h-34M770 570v-34"/>
+  </g>
+  <text x="40" y="565" font-family="monospace" font-size="13" fill="#39FF88" opacity="0.55" letter-spacing="3">// MODULE-SWAP · PLACEHOLDER</text>
+</svg>
